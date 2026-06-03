@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
+import * as z from 'zod'
 import { Loader2, ChevronRight } from 'lucide-react'
 import { createExpenseSchema, type CreateExpenseInput } from '@/lib/validations'
 import { SplitEqualForm } from './SplitEqualForm'

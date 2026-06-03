@@ -1,6 +1,6 @@
 'use client'
 
-import  from 'react'
+import { useState } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
@@ -22,7 +22,6 @@ import { CurrencyDisplay } from '@/components/shared/CurrencyDisplay'
 import { UserAvatar } from '@/components/shared/UserAvatar'
 import { ExpenseChat } from '@/components/expenses/ExpenseChat'
 import { PageSkeleton } from '@/components/shared/LoadingSkeleton'
-import { useState } from 'react'
 
 const SPLIT_TYPE_LABELS: Record<string, string> = {
   EQUAL: 'Equal Split',
