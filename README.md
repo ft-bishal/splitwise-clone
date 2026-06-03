@@ -3,7 +3,7 @@
 A full-stack expense-splitting application built with Next.js 14, PostgreSQL (Supabase), and real-time chat via Pusher.
 
 ## 🌐 Live App
-> Deploy to Vercel and update this URL
+> [https://splitwise-clone-ivory.vercel.app](https://splitwise-clone-ivory.vercel.app)
 
 ## 🛠️ Tech Stack
 
