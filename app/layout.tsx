@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 import { Toaster } from 'react-hot-toast'
 import { Providers } from './providers'
+import { Analytics } from "@vercel/analytics/react"
 
 export const metadata: Metadata = {
   title: 'SplitEase — Split Expenses with Friends',
@@ -53,6 +54,7 @@ export default function RootLayout({
               },
             }}
           />
+          <Analytics />
         </Providers>
       </body>
     </html>
